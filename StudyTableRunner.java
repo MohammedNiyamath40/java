@@ -21,4 +21,8 @@ class StudyTableRunner {
 		System.out.println("-------------------Object 10-------------------------------");
 		StudyTable tableTen = new StudyTable("Flipkart Perfect", "Plywood", 1, true, 1899.50, 6, 80);
 	}
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> b37a36c (Object)
